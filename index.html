@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta Tags -->
+  <title>Ramkumar Sundaram | Full Stack Developer — PHP · Laravel · React.js · REST API</title>
+  <meta name="title" content="Ramkumar Sundaram | Full Stack Developer — PHP · Laravel · React.js · REST API" />
+  <meta name="description" content="Full Stack Developer with 2+ years of experience building scalable web applications using PHP, Laravel, React.js and REST APIs. Currently building a healthcare SaaS platform serving 150+ clinics across India." />
+  <meta name="keywords" content="Ramkumar Sundaram, Full Stack Developer, PHP Developer, Laravel Developer, React.js Developer, REST API, Healthcare SaaS, MySQL, JWT Authentication, Madurai, Tamil Nadu, India" />
+  <meta name="author" content="Ramkumar Sundaram" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ramkumar-sundaram.dev/" />
+  <meta property="og:title" content="Ramkumar Sundaram | Full Stack Developer — PHP · Laravel · React.js" />
+  <meta property="og:description" content="Full Stack Developer with 2+ years of experience. Building healthcare SaaS serving 150+ clinics. Specialist in Laravel, React.js and REST APIs." />
+  <meta property="og:image" content="https://ramkumar-sundaram.dev/og-image.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://ramkumar-sundaram.dev/" />
+  <meta property="twitter:title" content="Ramkumar Sundaram | Full Stack Developer" />
+  <meta property="twitter:description" content="Full Stack Developer building enterprise healthcare SaaS, currency exchange platforms and MERN marketplaces." />
+  <meta property="twitter:image" content="https://ramkumar-sundaram.dev/og-image.jpg" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ramkumar Sundaram",
+    "jobTitle": "Full Stack Developer",
+    "description": "Full Stack Developer with 2+ years of experience building scalable and secure web applications using PHP, Laravel, React.js, Node.js, JavaScript, and MySQL.",
+    "url": "https://ramkumar-sundaram.dev",
+    "email": "ramkumar742k@gmail.com",
+    "telephone": "+91-8220442428",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Madurai",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/ramkumar-sundaram",
+      "https://www.linkedin.com/in/ramkumar-sundaram"
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Thiagarajar College, Madurai",
+        "description": "M.Sc Computer Science (2020–2022)"
+      }
+    ],
+    "knowsAbout": ["PHP", "Laravel", "React.js", "JavaScript", "MySQL", "REST API", "JWT Authentication", "Node.js", "MongoDB", "TypeScript", "AWS", "Docker"]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <link rel="stylesheet" href="style.css?v=1.0.1" />
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+  ============================================================ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>
+        <span class="loader-name">RS</span>
+        <span class="loader-bracket">/&gt;</span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <p class="loader-text" id="loaderText">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CURSOR SPOTLIGHT
+  ============================================================ -->
+  <div id="cursor-spotlight" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Global Background Animations -->
+  <div id="particles-js" aria-hidden="true"></div>
+  <div class="global-mesh" aria-hidden="true">
+    <div class="mesh-blob mesh-blob-1"></div>
+    <div class="mesh-blob mesh-blob-2"></div>
+    <div class="mesh-blob mesh-blob-3"></div>
+    <div class="mesh-blob mesh-blob-4"></div>
+  </div>
+  <div class="global-grid" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" role="navigation" aria-label="Main Navigation">
+      <a href="#home" class="nav-logo" aria-label="Ramkumar Sundaram — Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Ramkumar</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills"     class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects"   class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#services"   class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-nav" aria-label="Hire Ramkumar">Hire Me</a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about"      class="mobile-link">About</a></li>
+        <li><a href="#skills"     class="mobile-link">Skills</a></li>
+        <li><a href="#projects"   class="mobile-link">Projects</a></li>
+        <li><a href="#services"   class="mobile-link">Services</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#contact"    class="mobile-link">Contact</a></li>
+        <li><a href="#contact"    class="btn btn-primary mobile-cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="home" class="hero-section" aria-label="Hero — Ramkumar Sundaram">
+    <div class="hero-content">
+      <h1 class="hero-headline" id="heroHeadline">
+        Building Software That<br/>
+        <span class="headline-gradient">Solves Real Business Problems</span>
+      </h1>
+
+      <p class="hero-sub" id="heroSub">
+        Full Stack Developer focused on Healthcare SaaS, Business Platforms, E-Commerce Systems and Modern Web Applications.
+      </p>
+
+      <div class="hero-ctas" id="heroCtas">
+        <a href="#projects" class="btn btn-primary btn-lg" id="btnExploreProducts">
+          Explore Products
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Visual — Ecosystem Visualizer -->
+    <div class="hero-visual" id="heroVisual" aria-hidden="true">
+      <div class="ecosystem-visualizer">
+        <!-- Connecting Glow Lines -->
+        <svg class="ecosystem-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+          <line x1="250" y1="250" x2="100" y2="100" class="eco-line line-1" />
+          <line x1="250" y1="250" x2="400" y2="100" class="eco-line line-2" />
+          <line x1="250" y1="250" x2="100" y2="400" class="eco-line line-3" />
+          <line x1="250" y1="250" x2="400" y2="400" class="eco-line line-4" />
+          
+          <circle cx="250" cy="250" r="4" class="eco-pulse pulse-1" />
+          <circle cx="250" cy="250" r="4" class="eco-pulse pulse-2" />
+          <circle cx="250" cy="250" r="4" class="eco-pulse pulse-3" />
+          <circle cx="250" cy="250" r="4" class="eco-pulse pulse-4" />
+        </svg>
+
+        <!-- Central Core Hub -->
+        <div class="eco-node node-core">
+          <div class="core-glow"></div>
+          <span class="core-text">RS</span>
+        </div>
+
+        <!-- Clinic SaaS Node -->
+        <div class="eco-node node-clinic" data-project="1">
+          <div class="node-glow"></div>
+          <div class="node-icon">🏥</div>
+          <span class="node-label">Clinic SaaS</span>
+        </div>
+
+        <!-- ZHA Fashion Node -->
+        <div class="eco-node node-fashion" data-project="2">
+          <div class="node-glow"></div>
+          <div class="node-icon">✨</div>
+          <span class="node-label">Fashion Studio</span>
+        </div>
+
+        <!-- Beauty SaaS Node -->
+        <div class="eco-node node-beauty" data-project="3">
+          <div class="node-glow"></div>
+          <div class="node-icon">💅</div>
+          <span class="node-label">Beauty SaaS</span>
+        </div>
+
+        <!-- E-Commerce Node -->
+        <div class="eco-node node-ecommerce" data-project="4">
+          <div class="node-glow"></div>
+          <div class="node-icon">🛍️</div>
+          <span class="node-label">E-Commerce</span>
+         <a href="#philosophy" class="scroll-indicator" aria-label="Scroll to Philosophy section">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" class="section about-section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title" id="about-title">About Me</h2>
+        <p class="section-desc">A passionate engineer building software that powers real healthcare SaaS and business platforms.</p>
+      </div>
+
+      <div class="about-grid reveal-up">
+        <!-- Photo Column -->
+        <div class="about-photo-col">
+          <div class="about-photo-card">
+            <div class="photo-glow-border"></div>
+            <div class="photo-container">
+              <img src="ramkumar.jpg" alt="Ramkumar Sundaram" class="about-photo" />
+              <div class="photo-overlay"></div>
+            </div>
+            <!-- Interactive badge overlay -->
+            <div class="photo-badge">
+              <span class="badge-dot"></span>
+              <span>Available for Hire</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-story">
+          <div class="about-story-card">
+            <h3 class="about-story-title">My Journey</h3>
+            <p>
+              I am a Full Stack Developer with over 2 years of professional experience building scalable and secure web applications. Based in Madurai, India, I specialize in the PHP/Laravel ecosystem, Vue.js, React.js, and database engineering.
+            </p>
+            <p>
+              Currently, I work at NED Tech, contributing to <strong>Silicon Practice</strong>, a production healthcare SaaS platform that helps manage patients, appointments, and EHR documents across 150+ clinics.
+            </p>
+            <p>
+              My focus is always on engineering technical durability, writing self-documenting code, and optimizing systems for sub-150ms response times. I hold a Master's degree (M.Sc) in Computer Science from Thiagarajar College, Madurai.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-details">
+          <div class="about-details-card">
+            <h3 class="about-story-title">Core Focus</h3>
+            <ul class="about-focus-list">
+              <li>
+                <span class="focus-icon">🏥</span>
+                <div>
+                  <strong>Healthcare SaaS</strong>
+                  <span>Centralized clinic dashboards, prescription engines, and patient records.</span>
+                </div>
+              </li>
+              <li>
+                <span class="focus-icon">⚡</span>
+                <div>
+                  <strong>Performance Engineering</strong>
+                  <span>Query optimization, strategic caching, and sub-150ms response times.</span>
+                </div>
+              </li>
+              <li>
+                <span class="focus-icon">🔒</span>
+                <div>
+                  <strong>Secure Architecture</strong>
+                  <span>JWT authentication, role-based access control, and strict API safety.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Philosophy Grid (Integrated directly into About) -->
+      <div class="philosophy-title-wrap reveal-up" style="margin-top: 5rem; text-align: center;">
+        <span class="section-label" style="font-size: 0.65rem;">My Principles</span>
+        <h3 style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: var(--text); margin-top: 0.5rem; margin-bottom: 3rem;">Engineering Philosophy</h3>
+      </div>
+
+      <div class="philosophy-grid">
+        <!-- Build Card -->
+        <div class="philosophy-card reveal-up" data-delay="0">
+          <div class="card-glow"></div>
+          <div class="philosophy-num">01</div>
+          <div class="philosophy-icon">⚙️</div>
+          <h3>Build</h3>
+          <p>Architecting modular, type-safe, and self-documenting code. Selecting stable, battle-tested tech stacks that map directly to business specifications.</p>
+        </div>
+
+        <!-- Scale Card -->
+        <div class="philosophy-card reveal-up" data-delay="100">
+          <div class="card-glow"></div>
+          <div class="philosophy-num">02</div>
+          <div class="philosophy-icon">📈</div>
+          <h3>Scale</h3>
+          <p>Designing database schemas for high performance, caching strategically to support heavy loads, and optimizing API response times below 150ms.</p>
+        </div>
+
+        <!-- Optimize Card -->
+        <div class="philosophy-card reveal-up" data-delay="200">
+          <div class="card-glow"></div>
+          <div class="philosophy-num">03</div>
+          <div class="philosophy-icon">⚡</div>
+          <h3>Optimize</h3>
+          <p>Automating workflows, continuous performance tuning, eliminating bottlenecks, and crafting snappy interfaces that drive user retention.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TECHNICAL SKILLS SECTION
+  ============================================================ -->
+  <section id="skills" class="section skills-section" aria-labelledby="skills-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Expertise Stack</span>
+        <h2 class="section-title" id="skills-title">Technical Capabilities</h2>
+        <p class="section-desc">Practical stack of technologies, frameworks, and workflows used to build enterprise-grade software products.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Backend Card -->
+        <div class="skill-cat-card reveal-up" data-delay="0">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🖥️</span>
+            <h3>Backend Engineering</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">Laravel Framework</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">REST API Design</span>
+            <span class="tech-badge">JWT Authentication</span>
+            <span class="tech-badge">RBAC Authorization</span>
+            <span class="tech-badge">Eloquent ORM</span>
+            <span class="tech-badge">Composer</span>
+          </div>
+        </div>
+
+        <!-- Frontend Card -->
+        <div class="skill-cat-card reveal-up" data-delay="100">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="tech-badge">React.js</span>
+            <span class="tech-badge">Vue.js</span>
+            <span class="tech-badge">Redux Toolkit</span>
+            <span class="tech-badge">JavaScript (ES6+)</span>
+            <span class="tech-badge">TailwindCSS</span>
+            <span class="tech-badge">CSS Grid & Flexbox</span>
+            <span class="tech-badge">Aesthetic UI Grid</span>
+            <span class="tech-badge">NPM / Vite</span>
+          </div>
+        </div>
+
+        <!-- Database & DevOps Card -->
+        <div class="skill-cat-card reveal-up" data-delay="200">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📦</span>
+            <h3>Data &amp; Operations</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">MongoDB</span>
+            <span class="tech-badge">Database Design</span>
+            <span class="tech-badge">AWS Cloud</span>
+            <span class="tech-badge">Docker Containerization</span>
+            <span class="tech-badge">Git &amp; GitHub</span>
+            <span class="tech-badge">Query Optimization</span>
+            <span class="tech-badge">Postman Testing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRODUCTS SHOWCASE SECTION
+  ============================================================ -->
+  <section id="projects" class="projects-section" aria-labelledby="projects-title">
+    <div class="section-header container reveal-up" style="margin-bottom: 2rem;">
+      <span class="section-label">Featured Products</span>
+      <h2 class="section-title" id="projects-title">Products I Have Built</h2>
+      <p class="section-desc">Production-grade applications engineered to solve real-world operational and commercial needs.</p>
+    </div>
+
+    <div class="projects-container">
+      <!-- Project 1 — Clinic Management SaaS Dashboard -->
+      <article class="project-block block-clinic" id="project-clinic">
+        <div class="project-bg-wrapper">
+          <img src="clinic_dashboard.png" class="project-bg-img" alt="Clinic Management SaaS Dashboard screenshot" />
+        </div>
+        <div class="project-overlay"></div>
+        <div class="project-content container">
+          <div class="project-badge">Currently Working On</div>
+          <h3 class="project-headline">Clinic Management SaaS Dashboard</h3>
+          <p class="project-description">
+            A modern SaaS-based Clinic Management Platform built to streamline healthcare operations through a centralized dashboard. The platform helps clinics manage patients, appointments, prescriptions, medicine packages, billing processes, and administrative workflows efficiently.
+          </p>
+          <div class="feature-pills">
+            <span class="pill">Patient Management</span>
+            <span class="pill">Prescriptions</span>
+            <span class="pill">Appointments</span>
+            <span class="pill">Medicine Packages</span>
+            <span class="pill">Billing</span>
+            <span class="pill">Reports</span>
+          </div>
+          <div class="project-tech-badges">
+            <span class="tech-badge">Laravel</span>
+            <span class="tech-badge">Vue.js</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">REST API</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn btn-primary" onclick="openCaseStudy(1)">View Case Study</button>
+            <span class="btn btn-ghost dev-status" style="pointer-events: none; opacity: 0.9;">
+              <span class="badge-dot"></span> In Active Production
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 — ZHA Fashion Studio -->
+      <article class="project-block block-fashion" id="project-fashion">
+        <div class="project-bg-wrapper">
+          <img src="fashion_studio.png" class="project-bg-img" alt="ZHA Fashion Studio photography screenshot" />
+        </div>
+        <div class="project-overlay"></div>
+        <div class="project-content container">
+          <div class="project-badge">Brand Lookbook &amp; Commerce</div>
+          <h3 class="project-headline">ZHA Fashion Studio</h3>
+          <p class="project-description">
+            An editorial brand experience designed for luxury fashion labels. Built with magazine-style grid systems, aesthetic layouts, and fine-tuned product catalogs that elevate the brand's visual identity.
+          </p>
+          <div class="feature-pills">
+            <span class="pill">Fashion Lookbook</span>
+            <span class="pill">Collection Catalog</span>
+            <span class="pill">Brand Narrative</span>
+            <span class="pill">Media Galleries</span>
+          </div>
+          <div class="project-tech-badges">
+            <span class="tech-badge">Laravel</span>
+            <span class="tech-badge">Vue.js</span>
+            <span class="tech-badge">Aesthetic Grid</span>
+            <span class="tech-badge">Smooth Scroll</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://zha-fashion-studio.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <button class="btn btn-outline" onclick="openCaseStudy(2)">Case Study</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 — Beauty Parlour Management -->
+      <article class="project-block block-beauty" id="project-beauty">
+        <div class="project-bg-wrapper">
+          <img src="beauty_dashboard.png" class="project-bg-img" alt="Beauty Parlour Management System dashboard screenshot" />
+        </div>
+        <div class="project-overlay"></div>
+        <div class="project-content container">
+          <div class="project-badge">Business Operations SaaS</div>
+          <h3 class="project-headline">Beauty Parlour Management System</h3>
+          <p class="project-description">
+            A comprehensive business administration suite for salons and bridal service hubs. Built with an interactive scheduling flow visualizer, receipt tracking, and client profiles to streamline daily workflows.
+          </p>
+          <div class="feature-pills">
+            <span class="pill">Appointment Scheduler</span>
+            <span class="pill">Billing &amp; Receipts</span>
+            <span class="pill">Client Profiles CRM</span>
+            <span class="pill">Service Configuration</span>
+          </div>
+          <div class="project-tech-badges">
+            <span class="tech-badge">Laravel</span>
+            <span class="tech-badge">Vue.js</span>
+            <span class="tech-badge">Interactive Flow</span>
+            <span class="tech-badge">MySQL</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://bridal-management.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <button class="btn btn-outline" onclick="openCaseStudy(3)">Case Study</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 — E-Commerce Platform -->
+      <article class="project-block block-ecommerce" id="project-ecommerce">
+        <div class="project-bg-wrapper">
+          <img src="ecommerce_store.png" class="project-bg-img" alt="E-Commerce Platform storefront screenshot" />
+        </div>
+        <div class="project-overlay"></div>
+        <div class="project-content container">
+          <div class="project-badge">Digital Commerce Storefront</div>
+          <h3 class="project-headline">E-Commerce Platform</h3>
+          <p class="project-description">
+            A high-performance digital commerce platform featuring complex catalog management, secure role-based access, and a responsive checkout funnel engineered for speed.
+          </p>
+          <div class="feature-pills">
+            <span class="pill">Product Catalog</span>
+            <span class="pill">Dynamic Shopping Cart</span>
+            <span class="pill">Auth &amp; Orders Funnel</span>
+            <span class="pill">Admin Operations</span>
+          </div>
+          <div class="project-tech-badges">
+            <span class="tech-badge">Laravel</span>
+            <span class="tech-badge">Vue.js</span>
+            <span class="tech-badge">Cart Engine</span>
+            <span class="tech-badge">Tailwind Integration</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://ecommerce-roan-six-86.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <button class="btn btn-outline" onclick="openCaseStudy(4)">Case Study</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION
+  ============================================================ -->
+  <section id="services" class="section services-section" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What I Offer</span>
+        <h2 class="section-title" id="services-title">Operational Services</h2>
+        <p class="section-desc">Professional software development services tailored to automate operations, secure workflows, and drive business growth.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-icon">💻</div>
+          <h3>SaaS Dashboard Development</h3>
+          <p>Custom administrative dashboards, multi-tenant architectures, and patient/client scheduling portals built to streamline operations and records.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card reveal-up" data-delay="100">
+          <div class="service-icon">🔒</div>
+          <h3>API Integration & Security</h3>
+          <p>Designing fast RESTful APIs with secure JWT access tokens, role-based authorization rules, and automated audit logs for compliance.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card reveal-up" data-delay="200">
+          <div class="service-icon">⚡</div>
+          <h3>Database Tuning & Optimizing</h3>
+          <p>Query optimization, indexing strategies, data normalization, and server caching layers implemented to keep response latency below 150ms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE & EDUCATION SECTION
+  ============================================================ -->
+  <section id="experience" class="section experience-section" aria-labelledby="experience-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Work History</span>
+        <h2 class="section-title" id="experience-title">Experience &amp; Expertise</h2>
+        <p class="section-desc">Over 2+ years of professional development building production software in healthcare, fintech, and design sectors.</p>
+      </div>
+
+      <div class="experience-timeline">
+        <!-- NED Tech -->
+        <div class="timeline-block reveal-left">
+          <div class="timeline-badge"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Oct 2024 – Present · Madurai, India</span>
+            <h3>Full Stack Developer</h3>
+            <h4 class="timeline-company">NED Tech (Silicon Practice)</h4>
+            <p>
+              Contributing to Silicon Practice, a healthcare SaaS dashboard serving 150+ clinics across India. Architected modules for appointment calendars, prescription builders, billing processes, and patient EHR records. Optimized Laravel APIs and MySQL database schemas to reduce latency.
+            </p>
+            <div class="timeline-tags">
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">Vue.js</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">REST API</span>
+              <span class="tech-badge">JWT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hello Technologies -->
+        <div class="timeline-block reveal-right">
+          <div class="timeline-badge"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">May 2022 – Sep 2024 · Madurai, India</span>
+            <h3>PHP Developer</h3>
+            <h4 class="timeline-company">Hello Technologies</h4>
+            <p>
+              Developed 5+ production PHP/Laravel web applications, integrating third-party payment gateways, currency APIs, and media galleries. Optimized database structures, designed custom report modules, and mentored junior developers to reduce post-release defects.
+            </p>
+            <div class="timeline-tags">
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">TailwindCSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Thiagarajar College -->
+        <div class="timeline-block reveal-left">
+          <div class="timeline-badge"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2020 – 2022 · Madurai, India</span>
+            <h3>M.Sc Computer Science</h3>
+            <h4 class="timeline-company">Thiagarajar College</h4>
+            <p>
+              Acquired master-level foundations in database management, algorithm analysis, computer networks, and advanced programming constructs.
+            </p>
+            <div class="timeline-tags">
+              <span class="tech-badge">Computer Science</span>
+              <span class="tech-badge">DBMS</span>
+              <span class="tech-badge">Algorithms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title" id="contact-title">Ready to Build Something<br/><span class="gradient-text">Extraordinary?</span></h2>
+        <p class="section-desc">Available for full-time roles, freelance projects and technical consultations. Based in Madurai — open to remote &amp; relocation.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards reveal-left">
+
+          <a href="mailto:ramkumar742k@gmail.com" class="contact-card" aria-label="Send email to Ramkumar">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <strong>Email</strong>
+              <span>ramkumar742k@gmail.com</span>
+            </div>
+            <div class="contact-card-arrow" aria-hidden="true">→</div>
+          </a>
+
+          <a href="tel:+918220442428" class="contact-card" aria-label="Call Ramkumar">
+            <div class="contact-card-icon" style="background:#10b98115;color:#10b981">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.1a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <strong>Phone</strong>
+              <span>+91-8220442428</span>
+            </div>
+            <div class="contact-card-arrow" aria-hidden="true">→</div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ramkumar-sundaram" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit LinkedIn profile">
+            <div class="contact-card-icon" style="background: #0077b520; color:#0077b5">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/in/ramkumar-sundaram</span>
+            </div>
+            <div class="contact-card-arrow" aria-hidden="true">→</div>
+          </a>
+
+          <a href="https://github.com/ramkumar-sundaram" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit GitHub profile">
+            <div class="contact-card-icon" style="background: #17171715; color:#171717">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-3.794 23.394c.6.111.82-.26.82-.577v-2.165c-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.085 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.218.694.825.576A12 12 0 0 0 12 0z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <strong>GitHub</strong>
+              <span>github.com/ramkumar-sundaram</span>
+            </div>
+            <div class="contact-card-arrow" aria-hidden="true">→</div>
+          </a>
+
+          <a href="https://wa.me/918220442428" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="WhatsApp Ramkumar">
+            <div class="contact-card-icon" style="background: #25d36615; color:#25d366">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <strong>WhatsApp</strong>
+              <span>+91-8220442428 · Quick Chats</span>
+            </div>
+            <div class="contact-card-arrow" aria-hidden="true">→</div>
+          </a>
+
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-subtitle">I respond within 24 hours on business days. Based in IST (UTC+5:30).</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" placeholder="John Smith" required autocomplete="name" aria-required="true"/>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" placeholder="john@company.com" required autocomplete="email" aria-required="true"/>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Job Opportunity / Project Inquiry / Collaboration" required aria-required="true"/>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-budget">Project Budget</label>
+              <select id="contact-budget" name="budget" aria-label="Select project budget range">
+                <option value="">Select budget range (optional)</option>
+                <option value="<5k">Under $5,000</option>
+                <option value="5-15k">$5,000 – $15,000</option>
+                <option value="15-50k">$15,000 – $50,000</option>
+                <option value="50k+">$50,000+</option>
+                <option value="discuss">Let's discuss</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" placeholder="Tell me about your project, tech stack, timeline and goals..." rows="5" required aria-required="true"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span class="submit-text">Send Message</span>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Message sent! Ramkumar will respond within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo" aria-label="Back to top">
+              <span class="logo-bracket">&lt;</span>
+              <span class="logo-name">Ramkumar</span>
+              <span class="logo-bracket">/&gt;</span>
+            </a>
+            <p class="footer-desc">Full Stack Developer — PHP · Laravel · React.js · REST API. Building healthcare SaaS and enterprise platforms from Madurai, Tamil Nadu.</p>
+            <div class="footer-socials" aria-label="Social media links">
+              <a href="https://github.com/ramkumar-sundaram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-3.794 23.394c.6.111.82-.26.82-.577v-2.165c-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.085 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.218.694.825.576A12 12 0 0 0 12 0z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/ramkumar-sundaram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="mailto:ramkumar742k@gmail.com" class="social-link" aria-label="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+              <a href="https://wa.me/918220442428" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#philosophy">Philosophy</a></li>
+              <li><a href="#projects">Products</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-services">
+            <h4>Expertise</h4>
+            <ul>
+              <li>PHP / Laravel</li>
+              <li>React.js / Redux</li>
+              <li>REST API / JWT</li>
+              <li>MySQL / MongoDB</li>
+              <li>Healthcare SaaS</li>
+              <li>MERN Stack</li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-info">
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:ramkumar742k@gmail.com">ramkumar742k@gmail.com</a>
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.1a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+918220442428">+91-8220442428</a>
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Madurai, Tamil Nadu, India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="footerYear"></span> Ramkumar Sundaram. All rights reserved. Built with ❤️ and precision.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- Case Study Modal -->
+  <div id="caseStudyModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCaseStudy()" aria-label="Close case study">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

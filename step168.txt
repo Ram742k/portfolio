@@ -1,0 +1,29 @@
+Created At: 2026-06-13T05:55:27Z
+Completed At: 2026-06-13T05:55:27Z
+File Path: `file:///c:/portfolio/index.html`
+Total Lines: 1479
+Total Bytes: 88545
+Showing lines 960 to 980
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+960:             </div>
+961: 
+962:             <div class="project-actions">
+963:               <a href="https://ecommerce-roan-six-86.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="View E-Commerce Platform live website">
+964:                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+965:                 Live Website
+966:               </a>
+967:               <button class="btn btn-outline" onclick="openCaseStudy(3)" aria-label="View case study">Case Study</button>
+968:             </div>
+969:           </div>
+970:         </article>
+971: 
+972:       </div>
+973:     </div>
+974:   </section>
+975: 
+976:   <!-- ============================================================
+977:        SERVICES SECTION
+978:   ============================================================ -->
+979:   <section id="services" class="section services-section" aria-labelledby="services-title">
+980:     <div class="container">
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

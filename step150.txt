@@ -1,0 +1,61 @@
+Created At: 2026-06-13T05:53:56Z
+Completed At: 2026-06-13T05:53:57Z
+File Path: `file:///c:/portfolio/index.html`
+Total Lines: 1479
+Total Bytes: 88545
+Showing lines 800 to 1100
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+800:             <h3 class="project-title">MoneyPro — Currency Exchange App</h3>
+801:             <p class="project-desc">
+802:               A full-stack multi-role currency exchange platform for Malaysian clients with <strong>real-time forex rate integration</strong>, multi-currency transaction processing, JWT-secured dashboards for Agent, Admin and Auditor roles, and automated reconciliation workflows that cut manual effort by 50%.
+803:             </p>
+804: 
+805:             <div class="project-features">
+806:               <span class="feature-tag">Real-Time Forex Rates</span>
+807:               <span class="feature-tag">Multi-Currency Transactions</span>
+808:               <span class="feature-tag">Audit Logs</span>
+809:               <span class="feature-tag">Role-Based Dashboards</span>
+810:               <span class="feature-tag">Regulatory Compliance</span>
+811:             </div>
+812: 
+813:             <div class="project-tech">
+814:               <span class="tech-pill laravel-pill">PHP · Laravel</span>
+815:               <span class="tech-pill mysql-pill">MySQL</span>
+816:               <span class="tech-pill api-pill">REST API</span>
+817:               <span class="tech-pill js-pill">JavaScript</span>
+818:               <span class="tech-pill pay-pill">JWT Auth</span>
+819:             </div>
+820: 
+821:             <div class="project-perf">
+822:               <div class="perf-metric">
+823:                 <span class="perf-score" style="color:#22c55e">50%</span>
+824:                 <span class="perf-label">Less Reconciliation</span>
+825:               </div>
+826:               <div cla
+<truncated 16970 bytes>
+al-up">
+1077:         <span class="section-label">Work History</span>
+1078:         <h2 class="section-title" id="experience-title">Experience &amp; Expertise</h2>
+1079:         <p class="section-desc">2+ years of professional software development across healthcare, fintech and e-commerce</p>
+1080:       </div>
+1081: 
+1082:       <div class="exp-grid">
+1083:         <div class="exp-timeline reveal-left">
+1084: 
+1085:           <div class="exp-item">
+1086:             <div class="exp-dot"></div>
+1087:             <div class="exp-content">
+1088:               <span class="exp-period">Oct 2024 – Present · Madurai, India</span>
+1089:               <h3>Full Stack Developer — NED Tech</h3>
+1090:               <p>Contributing to Silicon Practice, a production healthcare SaaS serving 150+ clinics. Building appointment scheduling, patient records management, real-time analytics and automated reminder workflows. Architected sub-150ms REST APIs with Laravel, Eloquent ORM and server-side caching.</p>
+1091:               <div class="exp-stack"><span>PHP</span><span>Laravel</span><span>React.js</span><span>JWT / RBAC</span><span>MySQL</span><span>Agile</span></div>
+1092:             </div>
+1093:           </div>
+1094: 
+1095:           <div class="exp-item">
+1096:             <div class="exp-dot"></div>
+1097:             <div class="exp-content">
+1098:               <span class="exp-period">May 2022 – Sep 2024 · Madurai, India</span>
+1099:               <h3>PHP Developer — Hello Technologies</h3>
+1100:               <p>Engineered 5+ production PHP/Laravel web applications with 40% reduction in vulnerability exposure. Integrated 10+ third-party APIs cutting onboarding time by 25%. Optimized MySQL queries for 35% faster page loads. Led code reviews for 6-member team reducing post-release defects by 30%. Mentored 2 junior developers.</p>
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
